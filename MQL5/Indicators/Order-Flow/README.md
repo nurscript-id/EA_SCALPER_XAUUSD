@@ -1,3 +1,3 @@
 # Order Flow
 
-Indikator order-flow: Footprint, Cumulative Volume Delta (CVD), Delta, Point of Control (POC), Value Area dan cluster.
+Indikator Footprint, CVD, Delta, POC, Value Area dan cluster.

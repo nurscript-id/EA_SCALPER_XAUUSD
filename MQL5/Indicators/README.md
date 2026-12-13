@@ -1,13 +1,11 @@
 # MT5 Indicators
 
-Indikator visual dan alat analisis untuk repository EA_SCALPER_XAUUSD.
+Daftar indikator visual pada repository EA_SCALPER_XAUUSD.
 
 ## Kategori
 
-- `Market-Structure/`: SMC, struktur pasar, zona dan konteks ICT.
-- `Order-Flow/`: Footprint, CVD, Delta, POC dan cluster.
-- `Dashboards/`: Panel pemantauan EA dan statistik trading.
+- `Market-Structure/`: SMC/ICT, struktur pasar, BOS/CHoCH, Order Blocks dan FVG.
+- `Order-Flow/`: Footprint, CVD, Delta, POC, Value Area dan cluster.
+- `Dashboards/`: Dashboard status EA, risiko dan statistik.
 
-## Catatan
-
-File indikator utama tetap berada di direktori ini agar kompatibilitas path/include dan workflow lama tidak berubah. Folder kategori disiapkan untuk pemindahan bertahap setelah dependensi dan referensi diperiksa.
+Periksa kembali konfigurasi MetaTrader 5 / MetaEditor yang menggunakan path lama setelah pembaruan ini.

@@ -1,3 +1,3 @@
 # Dashboards
 
-Dashboard visual untuk status EA, ringkasan akun, risiko dan statistik trading.
+Dashboard visual untuk status EA, risiko dan statistik trading.
